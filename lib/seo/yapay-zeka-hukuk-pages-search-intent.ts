@@ -89,9 +89,9 @@ export const YAPAY_ZEKA_HUKUK_SEARCH_INTENT_PAGES = [
   createRehberPage({
     slug: "chatgpt-sozlesme-analizi-guvenli-mi",
     h1: "ChatGPT ile sözleşme analizi güvenli mi? — dikkat edilecekler",
-    metaTitle: "ChatGPT sözleşme analizi güvenli mi? 2026 değerlendirmesi",
+    metaTitle: "Sözleşmenizi ChatGPT'ye yapıştırmadan önce: riskler ve güvenli kullanım",
     metaDescription:
-      "ChatGPT gibi genel amaçlı sohbet araçlarıyla sözleşme analizinin güçlü ve zayıf yönleri: halüsinasyon riski, veri paylaşımı ve profesyonel inceleme ihtiyacı.",
+      "ChatGPT sözleşmeyi okuyabilir ama kanun maddesi uydurabilir ve kişisel verilerinizi saklayabilir. Güvenli kullanım için kurallar ve kaynak gösteren alternatifler.",
     keywords: [
       "chatgpt sözleşme analizi",
       "chatgpt hukuk güvenli mi",

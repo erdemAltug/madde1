@@ -752,9 +752,9 @@ export const REHBER_DAILY_DEEP_PAGES = [
   createRehberPage({
     slug: "dijital-abonelik-otomatik-yenileme-iptal",
     h1: "Dijital abonelikte otomatik yenileme ve iptal rehberi",
-    metaTitle: "Otomatik yenilenen abonelik nasıl iptal edilir? 2026 adım adım ve iade",
+    metaTitle: "Abonelik habersiz yenilendi mi? İptal ve para iadesi (2026)",
     metaDescription:
-      "Uygulama, platform ve dijital hizmet aboneliklerinde otomatik yenileme, cayma, iptal kanıtı, kart çekimi ve tüketici başvurusu.",
+      "Kartınızdan habersiz yenileme ücreti mi çekildi? Aboneliği iptal etme, parayı geri isteme ve şirket cevap vermezse tüketici şikâyeti için adım adım yol.",
     keywords: [
       "dijital abonelik otomatik yenileme iptal",
       "abonelik iptali",

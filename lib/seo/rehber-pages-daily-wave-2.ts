@@ -444,9 +444,9 @@ export const REHBER_DAILY_WAVE_2_PAGES = [
   createDailyPage({
     slug: "kiraci-kombi-bozulursa-kim-oder",
     h1: "Kiracı otururken kombi bozulursa masrafı kim öder?",
-    metaTitle: "Kombi bozulursa kim öder? Kiracı–ev sahibi rehberi",
+    metaTitle: "Kombi bozuldu: masrafı kiracı mı öder, ev sahibi mi? (2026)",
     metaDescription:
-      "Kombi arızasında bakım, büyük onarım, kullanıcı hatası ve acil servis masrafının kime ait olacağını belgelerle değerlendirin.",
+      "Kısa cevap: büyük arıza ev sahibinin, yıllık bakım kiracının. TBK m.301 ve 317'ye göre kimin ne ödediği, ev sahibi yaptırmazsa ne yapacağınız ve hazır bildirim metni.",
     keywords: ["kombi bozulursa kim öder", "kiracı kombi masrafı", "ev sahibi kombi tamiri", "kombi bakım sorumluluğu"],
     intro:
       "Kombi arızasında masrafın kime ait olduğu yalnızca ‘kiracı kullanıyor’ veya ‘cihaz ev sahibinin’ denilerek belirlenemez. Olağan kullanım gideri, periyodik bakım, cihazın yaşı, yapısal arıza ve kullanıcı kusuru ayrılmalıdır. Kiracı arızayı gecikmeden bildirmeli; ev sahibi de konutun kullanıma elverişli tutulmasına ilişkin sorumluluğunu değerlendirmelidir. Servis çağırmadan önce yazılı bildirim ve arıza tespiti yapılması masraf tartışmasını azaltır.",
@@ -504,9 +504,9 @@ export const REHBER_DAILY_WAVE_2_PAGES = [
   createDailyPage({
     slug: "internetten-alinan-urun-iade-edilmezse",
     h1: "İnternetten alınan ürünün iadesi kabul edilmezse ne yapılır?",
-    metaTitle: "İnternetten alınan ürün iade edilmezse ne yapılır? 2026 adım adım",
+    metaTitle: "Satıcı iadeyi kabul etmiyor mu? 14 gün kuralı ve şikâyet yolu",
     metaDescription:
-      "Cayma bildirimi, iade kargosu, istisnalar, para iadesi ve satıcı reddinde saklanacak belgeler için güncel tüketici rehberi.",
+      "İnternetten aldığınız ürünü 14 gün içinde gerekçesiz iade edebilirsiniz. Satıcı reddederse: hangi belgeleri saklayacağınız, e-Devlet'ten Tüketici Hakem Heyeti başvurusu ve parayı geri alma adımları.",
     keywords: ["internetten alınan ürün iade edilmezse", "online alışveriş iade reddi", "cayma hakkı", "para iadesi yapılmadı"],
     intro:
       "İnternet alışverişlerinde tüketici çoğu durumda belirli koşullarla cayma hakkına sahiptir; ancak ürün ve hizmet türüne göre istisnalar bulunabilir. Satıcının yalnızca ‘kutusu açıldı’ ya da ‘şirket politikamız’ demesi her ret kararını haklı yapmaz. Buna karşılık kişiye özel, hızlı bozulan veya niteliği gereği iadesi sınırlı bazı ürünlerde farklı kurallar uygulanabilir. Sonuç için sipariş tarihi, teslim, cayma bildirimi ve ürünün durumu birlikte incelenmelidir.",

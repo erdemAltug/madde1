@@ -277,9 +277,9 @@ export const BLOG_DAILY_DEEP_POSTS: BlogPostConfig[] = [
   blog({
     slug: "depozito-iadesi-yazili-ihtar-ornek",
     h1: "Depozito iadesi yazılı ihtar örneği — pratik adımlar",
-    metaTitle: "Depozito iadesi ihtarname örneği 2026 — hazır metin ve adımlar",
+    metaTitle: "Depozito iade edilmedi mi? Kopyala-gönder ihtarname örneği (2026)",
     metaDescription:
-      "Depozito iade edilmedi mi? Yazılı talep nasıl hazırlanır, hangi bilgiler olmalı, hangi kanal kullanılır? Örnek metin ve takip adımları.",
+      "Ev sahibi depozitoyu vermiyor mu? Doldurup gönderebileceğiniz hazır ihtarname metni, noter ve e-posta seçenekleri, cevap gelmezse sıradaki 3 adım.",
     keywords: [
       "depozito iadesi yazılı ihtar",
       "depozito ihtar örneği",
@@ -288,7 +288,7 @@ export const BLOG_DAILY_DEEP_POSTS: BlogPostConfig[] = [
     ],
     excerpt: "Sözlü talep yetmez — yazılı bildirim ve belge, sonraki adımların temeli.",
     publishedAt: "2026-08-05",
-    updatedAt: "2026-08-05",
+    updatedAt: "2026-11-28",
     intro:
       "Kiracılar tahliye sonrası depozito için aylarca bekleyebiliyor. Telefon görüşmeleri veya mesajlaşmalar çoğu zaman süreç için yeterli bir temel oluşturmaz. Yazılı bir talep göndermek hem tarih ve tutarı kayıt altına alır hem de sonraki adımlarda dayanak olur. Bu yazı genel bilgilendirme amaçlıdır; somut uyuşmazlığınız için avukata danışın.",
     sections: [
@@ -306,6 +306,16 @@ export const BLOG_DAILY_DEEP_POSTS: BlogPostConfig[] = [
           "Metinde şu bilgiler bulunmalıdır: sözleşme tarihi, kiralananın adresi, depozito tutarı ve ödeme şekli, tahliye tarihi, talep tarihi ve ödeme için tanınan makul süre. Ayrıca ödeme yapılmaması hâlinde yasal yollara başvurulacağını belirten bir cümle eklemek yaygındır.",
           "Örnek cümle (illüstratif): 'Kira sözleşmemiz 01.09.2023 tarihinde imzalanmış, güvence bedeli olarak 10.000 TL verilmiştir. 01.07.2026 tarihinde tahliye gerçekleşmiş, ancak bugüne kadar iade yapılmamıştır. Bu bildirimin tarafınıza ulaşmasından itibaren 10 gün içinde ilgili tutarın hesabıma ödenmesini talep ediyorum. Aksi hâlde yasal haklarımı kullanacağımı bildiririm.' Metni kendi durumunuza göre uyarlayın.",
           "Metni resmi ve ölçülü tutun; hakaret veya tehdit içeren ifadelerden kaçının. Talebinizi net tutar ve tarihe bağlamak, sonraki aşamalarda işinizi kolaylaştırır. Karmaşık veya yüksek tutarlı uyuşmazlıklarda metni bir avukatla birlikte hazırlamak daha güvenlidir.",
+        ],
+      },
+      {
+        title: "Hazır ihtarname metni (doldurup gönderin)",
+        paragraphs: [
+          "Köşeli parantez içindeki yerleri kendi bilgilerinizle doldurun. Metni noter, iadeli taahhütlü posta veya KEP ile gönderebilirsiniz.",
+          "KEŞİDECİ (Gönderen): [Ad Soyad], T.C. Kimlik No: [...], Adres: [yeni adresiniz]. MUHATAP (Alıcı): [Ev sahibinin ad soyadı], Adres: [ev sahibinin adresi]. KONU: Güvence bedelinin (depozitonun) iadesi talebidir.",
+          "AÇIKLAMALAR: 1) [Kiralananın adresi] adresindeki taşınmazı [sözleşme tarihi] tarihli kira sözleşmesiyle tarafınızdan kiraladım ve sözleşme kapsamında [tutar] TL güvence bedelini [nakit / banka havalesi / bankaya vadeli hesap] yoluyla ödedim. 2) Kiralananı [tahliye tarihi] tarihinde tahliye ederek anahtarları tarafınıza teslim ettim. Teslim sırasında taşınmazda olağan kullanım dışında bir hasar bulunmamaktadır. 3) Bugüne kadar güvence bedeli tarafıma iade edilmemiştir.",
+          "TALEP: [tutar] TL güvence bedelinin, işbu ihtarnamenin tebliğinden itibaren [7 / 10] gün içinde [IBAN ve hesap sahibi adı] hesabıma ödenmesini; aksi hâlde yasal faiziyle birlikte tahsili için icra takibi ve yasal yollara başvuracağımı, doğacak tüm masrafların tarafınıza ait olacağını ihtar ederim. Tarih: [...] — İmza: [...]",
+          "Bu metin genel bir taslaktır. Ev sahibi hasar iddiasında bulunuyorsa ya da güvence bedeli bankaya yatırıldıysa metni durumunuza göre değiştirmeniz gerekir; Clause asistanına durumunuzu yazarak kendinize uyarlanmış bir taslak isteyebilirsiniz.",
         ],
       },
       {

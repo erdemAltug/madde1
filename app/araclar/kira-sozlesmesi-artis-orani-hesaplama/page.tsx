@@ -10,12 +10,12 @@ import { absoluteUrl, SITE_NAME } from "@/lib/seo/site";
 
 const path = KIRA_ARTIS_TOOL_PATH;
 const canonical = absoluteUrl(path);
-const title = "Ev sahibi zam istedi — yasal tavan ve mesaj";
+const title = "Kira artış oranı hesaplama 2026 — ev sahibi ne kadar zam yapabilir?";
 
 export const metadata: Metadata = {
   title,
   description:
-    "Ev sahibinin istediği kirayı Ekim 2026 yasal tavanıyla karşılaştır, mesajı kopyala. Dosya asistanında kalır.",
+    "Mevcut kiranızı ve yenileme ayını girin; güncel TÜFE 12 aylık ortalamasına göre yasal azami zammı ve yeni kiranızı hesaplayın. Ev sahibine gönderebileceğiniz hazır mesajla.",
   keywords: [
     "kira zammı yasal mı",
     "kira artış hesaplama 2026",

@@ -18,12 +18,13 @@ import {
   twitterSummaryLargeImage,
 } from "@/lib/seo/og";
 import { absoluteUrl, SITE_NAME } from "@/lib/seo/site";
+import { MIN_GROSS_2026, averageMonthlyNet, calculateSalaryRows } from "@/lib/salary/brut-net-2026";
 
 const path = BRUT_NET_MAAS_TOOL_PATH;
 const canonical = absoluteUrl(path);
-const title = "Brütten nete maaş hesaplama 2026 — aylık net maaş tablosu";
+const title = "Brüt net maaş hesaplama 2026: elinize ne geçer? (aylık tablo)";
 const description =
-  "2026 brüt maaştan net maaş hesaplama: SGK, işsizlik, kümülatif gelir vergisi, damga vergisi ve asgari ücret istisnasıyla 12 aylık ücretsiz tablo.";
+  "Brüt maaşınızı yazın, 12 ayın netini görün. 40.000, 50.000, 63.000, 84.000, 100.000 TL brüt kaç net? 2026 vergi dilimleri ve SGK kesintileriyle hazır tablo.";
 
 export const metadata: Metadata = {
   title,
@@ -61,7 +62,24 @@ const howToLd = buildHowToJsonLd({
   ],
 });
 
+/** "X brüt kaç net" aramaları için hazır tablo: değerler aracın kendi hesabından üretilir */
+const QUICK_GROSS = [MIN_GROSS_2026, 40_000, 50_000, 63_000, 75_000, 84_000, 100_000, 150_000];
+const tl = (n: number) => new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 0 }).format(Math.round(n)) + " TL";
+const QUICK_ROWS = QUICK_GROSS.map((gross) => {
+  const rows = calculateSalaryRows(gross);
+  return { gross, jan: rows[0].net, dec: rows[11].net, avg: averageMonthlyNet(gross) };
+});
+
+const quickFaqs = [63_000, 84_000, 100_000].map((g) => {
+  const row = QUICK_ROWS.find((r) => r.gross === g)!;
+  return {
+    question: `${tl(g).replace(" TL", "")} brüt kaç net 2026?`,
+    answer: `2026'da ${tl(g)} brüt maaşın Ocak ayı neti yaklaşık ${tl(row.jan)}, Aralık neti yaklaşık ${tl(row.dec)} olur; yıllık ortalama aylık net ${tl(row.avg)} civarındadır. Fark, yıl içinde vergi diliminin yükselmesinden kaynaklanır.`,
+  };
+});
+
 const faqs = [
+  ...quickFaqs,
   {
     question: "2026 brüt asgari ücret ve net asgari ücret ne kadar?",
     answer:
@@ -120,6 +138,40 @@ export default function BrutNetMaasHesaplamaPage() {
         </header>
 
         <SalaryCalculator analyticsToolId="brut_net_salary_page" />
+
+        <section aria-labelledby="hizli-tablo" className="mt-12">
+          <h2 id="hizli-tablo" className="text-2xl font-bold tracking-tight text-madde-ink">
+            2026 brütten nete hızlı tablo
+          </h2>
+          <p className="mt-2 text-[15px] text-slate-600">
+            Standart çalışan, ek ödeme yok. Vergi dilimi yıl içinde yükseldiği için Ocak ve Aralık neti farklıdır.
+          </p>
+          <div className="mt-5 overflow-x-auto rounded-2xl border border-slate-200">
+            <table className="w-full min-w-[520px] text-left text-sm">
+              <thead className="bg-slate-50 text-slate-600">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold">Aylık brüt</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Ocak neti</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Aralık neti</th>
+                  <th scope="col" className="px-4 py-3 font-semibold">Yıllık ort. net</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 tabular-nums">
+                {QUICK_ROWS.map((r) => (
+                  <tr key={r.gross}>
+                    <th scope="row" className="px-4 py-3 font-semibold text-slate-900">
+                      {tl(r.gross)}
+                      {r.gross === MIN_GROSS_2026 ? <span className="ml-1 text-xs font-normal text-slate-500">(asgari)</span> : null}
+                    </th>
+                    <td className="px-4 py-3 text-slate-700">{tl(r.jan)}</td>
+                    <td className="px-4 py-3 text-slate-700">{tl(r.dec)}</td>
+                    <td className="px-4 py-3 font-semibold text-slate-900">{tl(r.avg)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
 
         <article className="prose prose-slate mt-12 max-w-none prose-p:text-[15px] prose-p:leading-relaxed">
           <h2>2026 brütten nete maaş hesabında hangi kesintiler var?</h2>
