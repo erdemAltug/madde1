@@ -13,6 +13,7 @@ import type { User as SupabaseUser } from "@supabase/supabase-js";
 
 /** Kullanıcının niyetine göre: sor → haklarını öğren → belgeyle ilgilen → hesapla → oku */
 const primaryLinks = [
+  { href: "/surecler", label: "Süreçler" },
   { href: "/asistan", label: "Soru Sor" },
   { href: "/haklarim", label: "Haklarım" },
   { href: SOZLESME_TUZAK_TOOL_PATH, label: "Sözleşme Tara" },
