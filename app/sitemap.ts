@@ -1,3 +1,4 @@
+import { PROCESSES } from "@/lib/processes";
 import type { MetadataRoute } from "next";
 import { CONTRACT_ANALYSIS_SLUGS } from "@/lib/seo/contract-analysis-pages";
 import { SOZLESME_ANALIZI_SLUGS } from "@/lib/seo/sozlesme-analizi-pages";
@@ -193,6 +194,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const redirected = new Set(Object.keys(REDIRECTS).map((p) => `${SITE_URL}${p}`));
   return [
     ...staticRoutes,
+    { url: `${SITE_URL}/surecler`, changeFrequency: "weekly" as const, priority: 0.9 },
+    ...PROCESSES.map((p) => ({ url: `${SITE_URL}/surec/${p.slug}`, lastModified: new Date(p.lastVerified), changeFrequency: "monthly" as const, priority: 0.8 })),
     ...araclar,
     ...rehber,
     ...hukukiAnaliz,

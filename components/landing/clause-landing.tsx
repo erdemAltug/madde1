@@ -5,6 +5,7 @@ import { ContractAnalyzerModal } from "@/components/clause/contract-analyzer-mod
 import { SiteNavbar } from "@/components/landing/site-navbar";
 import { LandingHero } from "@/components/landing/landing-hero";
 import { LandingShowcase } from "@/components/landing/landing-showcase";
+import { LandingProcesses } from "@/components/landing/landing-processes";
 import { LandingHowWeWork } from "@/components/landing/landing-how-we-work";
 import { LandingStats } from "@/components/landing/landing-stats";
 import { LandingForYou } from "@/components/landing/landing-for-you";
@@ -64,6 +65,7 @@ export function ClauseLanding() {
       <SiteNavbar />
       <main id="ana-icerik" className="relative">
         <LandingHero onOpenAnalyzer={openAnalyzer} />
+        <LandingProcesses />
         <LandingShowcase />
         <LandingHowWeWork />
         <LandingForYou />

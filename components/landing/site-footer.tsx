@@ -308,7 +308,7 @@ export function SiteFooter({ showAsk = true }: { showAsk?: boolean } = {}) {
                 Güvenlik ve KVKK
               </Link>
               <p className="pt-2 font-bold text-deep-navy">İletişim</p>
-              <span className="block text-slate-600 font-medium">
+              <span className="block break-all text-slate-600 font-medium">
                 {CONTACT_EMAIL}
               </span>
             </div>
