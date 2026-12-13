@@ -231,7 +231,7 @@ export function AsistanWorkspace({ initialQuestion }: { initialQuestion?: string
             hesabınızda saklanır.
           </p>
           <Button asChild className="mt-6 rounded-xl bg-[#005BEA]">
-            <Link href={`/giris?kayit=1&next=${encodeURIComponent(nextPath)}`}>Ücretsiz kayıt ol</Link>
+            <Link href={`/giris?kayit=1&next=${encodeURIComponent(nextPath)}`}>Kayıt ol, sohbetlerin kaybolmasın</Link>
           </Button>
           <Button asChild variant="outline" className="mt-3 rounded-xl">
             <Link href={`/giris?next=${encodeURIComponent(nextPath)}`}>Giriş yap</Link>

@@ -82,7 +82,7 @@ export function LimitReachedDialog({
             >
               <Link href="/giris?kayit=1&next=/asistan">
                 <Sparkles className="mr-2 h-4 w-4" />
-                Ücretsiz kayıt ol — günde {registeredLimit} analiz
+                Kayıt ol — günde {registeredLimit} analiz
               </Link>
             </Button>
           ) : null}

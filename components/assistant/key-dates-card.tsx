@@ -143,7 +143,7 @@ export function KeyDatesCard({ contractText, analysisId = null, className }: Pro
               ? "Kaydediliyor…"
               : isLoggedIn
                 ? `${chosen.length} tarihi hatırlat`
-                : `${chosen.length} tarihi hatırlat · ücretsiz hesap`}
+                : `${chosen.length} tarihi hatırlat · kayıt ol`}
           </Button>
         ) : null}
         {state === "saved" ? (

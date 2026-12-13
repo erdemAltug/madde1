@@ -161,7 +161,7 @@ export function AuthToast() {
             className="mt-4 h-10 w-full rounded-xl bg-white font-bold text-indigo-950 hover:bg-indigo-50"
             onClick={() => setAuthOpen(true)}
           >
-            Ücretsiz kayıt olun
+            Kayıt olun, kaldığınız yerden devam edin
           </Button>
         </div>
       </div>
