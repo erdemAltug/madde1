@@ -4,7 +4,6 @@ import * as React from "react";
 import Link from "next/link";
 import {
   ArrowRight,
-  BellRing,
   Building2,
   Check,
   ExternalLink,
@@ -17,6 +16,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { captureEvent } from "@/lib/analytics/capture";
+import { ProcessReminders } from "@/components/process/process-reminders";
+import { useAuthSession } from "@/hooks/use-auth-session";
 import { FEES, feeTotal, formatTL } from "@/lib/processes/fees";
 import { matches, selectFees, type Channel, type Process } from "@/lib/processes/types";
 import { cn } from "@/lib/utils";
@@ -75,6 +76,7 @@ export function ProcessGuide({ process: p }: { process: Process }) {
   const steps = p.steps.filter((s) => matches(s.when, answers));
   const feeIds = selectFees(p, answers);
   const progress = docs.length ? Math.round((docs.filter((d) => done.includes(d.id)).length / docs.length) * 100) : 0;
+  const { isLoggedIn } = useAuthSession();
 
   const answer = (qid: string, value: string) => {
     setAnswers((a) => {
@@ -161,6 +163,15 @@ export function ProcessGuide({ process: p }: { process: Process }) {
         <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-100">
           <div className="h-full rounded-full bg-emerald-500 transition-all" style={{ width: `${progress}%` }} />
         </div>
+        {progress > 0 && !isLoggedIn ? (
+          <a
+            href="#hatirlatma"
+            className="mt-3 flex items-center justify-between gap-3 rounded-xl bg-sky-50 px-4 py-3 text-sm text-sky-900 ring-1 ring-sky-200 hover:bg-sky-100"
+          >
+            <span>İlerlemeniz sadece bu cihazda. Kayıt olun, kaybetmeyin ve süreleri size hatırlatalım.</span>
+            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden />
+          </a>
+        ) : null}
         <ul className="mt-4 space-y-2">
           {docs.map((d) => {
             const on = done.includes(d.id);
@@ -248,26 +259,7 @@ export function ProcessGuide({ process: p }: { process: Process }) {
         </ol>
       </section>
 
-      {/* Takip */}
-      <section className="flex flex-col gap-4 rounded-2xl bg-[#0B1B3A] p-6 text-white sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex gap-3">
-          <BellRing className="mt-0.5 h-5 w-5 shrink-0 text-sky-300" aria-hidden />
-          <div>
-            <p className="font-semibold">Bu süreci takibe alın</p>
-            <p className="mt-1 text-sm text-slate-300">
-              İlerlemeniz bu cihazda saklanıyor. Hesabınıza kaydedin; randevu ve teslim tarihlerini size hatırlatalım.
-            </p>
-          </div>
-        </div>
-        <Link
-          href={`/giris?kayit=1&next=${encodeURIComponent(`/surec/${p.slug}`)}`}
-          onClick={() => captureEvent("Process_Track_Click", { process: p.slug })}
-          className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-5 text-sm font-semibold text-slate-900 hover:bg-slate-100"
-        >
-          Takibe al
-          <ArrowRight className="h-4 w-4" aria-hidden />
-        </Link>
-      </section>
+      <ProcessReminders slug={p.slug} title={p.title} />
     </div>
   );
 }

@@ -69,7 +69,7 @@ export function SignupNudgeBanner({
               })
             }
           >
-            <Link href="/giris?kayit=1&next=/asistan">Ücretsiz kayıt ol</Link>
+            <Link href="/giris?kayit=1&next=/asistan">Kayıt ol, daha fazla analiz</Link>
           </Button>
           <button
             type="button"

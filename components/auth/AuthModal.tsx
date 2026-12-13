@@ -227,7 +227,7 @@ export function AuthModal({ open, onOpenChange, context = "save", next = "/panel
                   className="h-12 w-full rounded-xl text-base font-semibold"
                 >
                   {busy === "email" ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : null}
-                  Ücretsiz hesap oluştur
+                  Hesap oluştur
                 </Button>
               </form>
             ) : (
